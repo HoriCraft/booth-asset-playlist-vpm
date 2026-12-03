@@ -1,0 +1,132 @@
+{
+  "name": "BOOTHアセットプレイリスト / BOOTH Asset Playlist",
+  "id": "com.horicraft.asset-catalog.vpm",
+  "author": "HoriCraft",
+  "url": "https://horicraft.github.io/asset-catalog-vpm/index.json",
+  "packages": {
+    "com.horicraft.booth-library-unity": {
+      "versions": {
+        "1.0.0-candidate.3": {
+          "name": "com.horicraft.booth-library-unity",
+          "displayName": "HoriCraft Asset Catalog",
+          "version": "1.0.0-candidate.3",
+          "unity": "2022.3",
+          "license": "SEE LICENSE.md",
+          "description": "A paid, offline-activated unofficial Unity Editor extension by HoriCraft that connects to BOOTH Library Manager to browse products and link imported assets.",
+          "author": {
+            "name": "HoriCraft",
+            "email": "h.sorevolu@gmail.com"
+          },
+          "vpmDependencies": {},
+          "url": "https://horicraft.github.io/asset-catalog-vpm/packages/com.horicraft.booth-library-unity-1.0.0-candidate.3.zip",
+          "zipSHA256": "32a1147d48aa51c16c7254c2b97e760528bd9e2d70f77e55ab3dc93bee5c2c83"
+        },
+        "1.0.0-candidate.4": {
+          "name": "com.horicraft.booth-library-unity",
+          "displayName": "HoriCraft Asset Catalog",
+          "version": "1.0.0-candidate.4",
+          "unity": "2022.3",
+          "license": "SEE LICENSE.md",
+          "description": "A paid, offline-activated unofficial Unity Editor extension by HoriCraft that connects to BOOTH Library Manager to browse products and link imported assets.",
+          "author": {
+            "name": "HoriCraft",
+            "email": "h.sorevolu@gmail.com"
+          },
+          "vpmDependencies": {},
+          "url": "https://horicraft.github.io/asset-catalog-vpm/packages/com.horicraft.booth-library-unity-1.0.0-candidate.4.zip",
+          "zipSHA256": "bcdd5872921b90a8a320d6ed5525fd4152a0a0cc2d0b75c2a4820ac16aa32e7a"
+        },
+        "1.0.0-candidate.5": {
+          "name": "com.horicraft.booth-library-unity",
+          "displayName": "HoriCraft Asset Catalog",
+          "version": "1.0.0-candidate.5",
+          "unity": "2022.3",
+          "license": "SEE LICENSE.md",
+          "description": "A paid, offline-activated unofficial Unity Editor extension by HoriCraft that connects to BOOTH Library Manager to browse products and link imported assets.",
+          "author": {
+            "name": "HoriCraft",
+            "email": "h.sorevolu@gmail.com"
+          },
+          "vpmDependencies": {},
+          "url": "https://horicraft.github.io/asset-catalog-vpm/packages/com.horicraft.booth-library-unity-1.0.0-candidate.5.zip",
+          "zipSHA256": "9928639949b86f77f65b7bb98cf7de30776cf147502b486ffbddbddac71f9c59"
+        },
+        "1.0.0-candidate.6": {
+          "name": "com.horicraft.booth-library-unity",
+          "displayName": "アセットノート / Asset Notebook",
+          "version": "1.0.0-candidate.6",
+          "unity": "2022.3",
+          "license": "SEE LICENSE.md",
+          "description": "A paid, offline-activated unofficial Unity Editor extension by HoriCraft that connects to BOOTH Library Manager to browse products and link imported assets.",
+          "author": {
+            "name": "HoriCraft",
+            "email": "h.sorevolu@gmail.com"
+          },
+          "vpmDependencies": {},
+          "url": "https://horicraft.github.io/asset-catalog-vpm/packages/com.horicraft.booth-library-unity-1.0.0-candidate.6.zip",
+          "zipSHA256": "0661832cb3798a193d017e646bcdb2f977c54f099dd4975bee6e438f1ac1caaf"
+        },
+        "1.0.0": {
+          "name": "com.horicraft.booth-library-unity",
+          "displayName": "アセットノート / Asset Notebook",
+          "version": "1.0.0",
+          "unity": "2022.3",
+          "license": "SEE LICENSE.md",
+          "description": "A paid, offline-activated unofficial Unity Editor extension by HoriCraft that connects to BOOTH Library Manager to browse products and link imported assets.",
+          "author": {
+            "name": "HoriCraft",
+            "email": "h.sorevolu@gmail.com"
+          },
+          "vpmDependencies": {},
+          "url": "https://horicraft.github.io/asset-catalog-vpm/packages/com.horicraft.booth-library-unity-1.0.0.zip",
+          "zipSHA256": "818a7520a8edf0f0033b29e62a19149ae1222926e9ecde0ae04794ff7ff5556d"
+        },
+        "1.0.1": {
+          "name": "com.horicraft.booth-library-unity",
+          "displayName": "アセットノート / Asset Notebook",
+          "version": "1.0.1",
+          "unity": "2022.3",
+          "license": "SEE LICENSE.md",
+          "description": "A paid, offline-activated unofficial Unity Editor extension by HoriCraft that connects to BOOTH Library Manager to browse products and link imported assets.",
+          "author": {
+            "name": "HoriCraft",
+            "email": "h.sorevolu@gmail.com"
+          },
+          "vpmDependencies": {},
+          "url": "https://horicraft.github.io/asset-catalog-vpm/packages/com.horicraft.booth-library-unity-1.0.1.zip",
+          "zipSHA256": "2f2b5831e1ae58383e477167b70655f5419cc06a4d94def22e1106517bf53c4f"
+        },
+        "1.0.2": {
+          "name": "com.horicraft.booth-library-unity",
+          "displayName": "アセットノート / Asset Notebook",
+          "version": "1.0.2",
+          "unity": "2022.3",
+          "license": "SEE LICENSE.md",
+          "description": "A paid, offline-activated unofficial Unity Editor extension by HoriCraft that connects to BOOTH Library Manager to browse products and link imported assets.",
+          "author": {
+            "name": "HoriCraft",
+            "email": "h.sorevolu@gmail.com"
+          },
+          "vpmDependencies": {},
+          "url": "https://horicraft.github.io/asset-catalog-vpm/packages/com.horicraft.booth-library-unity-1.0.2.zip",
+          "zipSHA256": "a489473f9e6814b1aa132879153203248df1b7c5525c1f206f77e9c522393cc7"
+        },
+        "1.3.0": {
+          "name": "com.horicraft.booth-library-unity",
+          "displayName": "アセットノート / Asset Notebook",
+          "version": "1.3.0",
+          "unity": "2022.3",
+          "license": "SEE LICENSE.md",
+          "description": "A paid, offline-activated unofficial Unity Editor extension by HoriCraft that connects to BOOTH Library Manager to browse products and link imported assets.",
+          "author": {
+            "name": "HoriCraft",
+            "email": "h.sorevolu@gmail.com"
+          },
+          "vpmDependencies": {},
+          "url": "https://horicraft.github.io/asset-catalog-vpm/packages/com.horicraft.booth-library-unity-1.3.0.zip",
+          "zipSHA256": "af4404711b15d05cbcc8d610e6ecafd6ecf6ec6428801110ce8fcf3ae1790dc2"
+        }
+      }
+    }
+  }
+}
